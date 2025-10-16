@@ -1,0 +1,23 @@
+[
+  {
+    "date": "2025-10-16",
+    "chain_id": 1,
+    "chain_name": "Ethereum",
+    "contract_address": "0x2e3C5e514EEf46727DE1FE44618027A9b70D92FC",
+    "token_supply": 13006043.237960434
+  },
+  {
+    "date": "2025-10-16",
+    "chain_id": 56,
+    "chain_name": "BNB",
+    "contract_address": "0xF4F447E6AFa04c9D11Ef0e2fC0d7f19C24Ee55de",
+    "token_supply": 24678.371133459674
+  },
+  {
+    "date": "2025-10-16",
+    "chain_id": 42161,
+    "chain_name": "Arbitrum",
+    "contract_address": "0xF4F447E6AFa04c9D11Ef0e2fC0d7f19C24Ee55de",
+    "token_supply": 883123.4013947143
+  }
+]
